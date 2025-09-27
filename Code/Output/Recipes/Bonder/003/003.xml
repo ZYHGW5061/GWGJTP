@@ -1,0 +1,72 @@
+﻿<RecipeBody RecipeName="003">
+	<SubstrateInfos>
+		<IsMultiSubstrates>false</IsMultiSubstrates>
+		<IsMultiModules>false</IsMultiModules>
+		<IsPositionModules>false</IsPositionModules>
+		<PositionModulePointCount>0</PositionModulePointCount>
+		<PositionSubstratePointCount>0</PositionSubstratePointCount>
+		<IsMaterialInfoSettingsComplete>false</IsMaterialInfoSettingsComplete>
+		<IsMaterialPositionSettingsComplete>false</IsMaterialPositionSettingsComplete>
+		<IsMaterialPPSettingsComplete>false</IsMaterialPPSettingsComplete>
+		<IsMaterialMapSettingsComplete>false</IsMaterialMapSettingsComplete>
+		<IsMaterialAccuracySettingsComplete>false</IsMaterialAccuracySettingsComplete>
+		<MarkPoint X="0" Y="0" Z="0" Theta="0" />
+		<FirstSubstrateLocation X="0" Y="0" Z="0" Theta="0" />
+		<SubstrateCoordinateHomePoint X="0" Y="0" Z="0" Theta="0" />
+		<MaterialType>Substrate</MaterialType>
+		<WidthMM>0</WidthMM>
+		<HeightMM>0</HeightMM>
+		<PitchColumnMM>0</PitchColumnMM>
+		<PitchRowMM>0</PitchRowMM>
+		<ThicknessMM>0</ThicknessMM>
+		<RowCount>0</RowCount>
+		<ColumnCount>0</ColumnCount>
+		<ModuleWidthMM>0</ModuleWidthMM>
+		<ModuleHeightMM>0</ModuleHeightMM>
+		<ModulePitchColumnMM>0</ModulePitchColumnMM>
+		<ModulePitchRowMM>0</ModulePitchRowMM>
+		<ModuleRowCount>0</ModuleRowCount>
+		<ModuleColumnCount>0</ModuleColumnCount>
+		<CarrierType>Wafer</CarrierType>
+		<CarrierThicknessMM>0</CarrierThicknessMM>
+		<WaferThickness>0</WaferThickness>
+		<PositionSustrateVisionParameters>
+			<IsActive>false</IsActive>
+			<IsCompleted>false</IsCompleted>
+			<VisionPositionUsedCamera>None</VisionPositionUsedCamera>
+			<VisionPositionMethod>PatternSearch</VisionPositionMethod>
+			<AccuracyMethod>None</AccuracyMethod>
+			<AccuracyVisionPositionMethod>PatternSearch</AccuracyVisionPositionMethod>
+			<ShapeMatchConfigs />
+			<CircleSearchConfigs />
+			<EdgeSearchConfigs />
+		</PositionSustrateVisionParameters>
+		<PositionSustrateMarkVisionParameters />
+		<PositionModuleVisionParameters>
+			<IsActive>false</IsActive>
+			<IsCompleted>false</IsCompleted>
+			<VisionPositionUsedCamera>None</VisionPositionUsedCamera>
+			<VisionPositionMethod>PatternSearch</VisionPositionMethod>
+			<AccuracyMethod>None</AccuracyMethod>
+			<AccuracyVisionPositionMethod>PatternSearch</AccuracyVisionPositionMethod>
+			<ShapeMatchConfigs />
+			<CircleSearchConfigs />
+			<EdgeSearchConfigs />
+		</PositionModuleVisionParameters>
+		<SubstrateMeasureZPosOffset>0</SubstrateMeasureZPosOffset>
+		<SubstrateTopZSystemPos>0</SubstrateTopZSystemPos>
+	</SubstrateInfos>
+	<DispenserSettings>
+		<IsCompleted>false</IsCompleted>
+		<PredispensingMode>Off</PredispensingMode>
+		<PredispensingCount>0</PredispensingCount>
+		<PredispensingIntervalMinute>0</PredispensingIntervalMinute>
+		<PredispensingIntervalSecond>0</PredispensingIntervalSecond>
+		<PredispensingOffsetXMM>0</PredispensingOffsetXMM>
+		<PredispensingOffsetYMM>0</PredispensingOffsetYMM>
+		<DispenserSystemPosXMM>0</DispenserSystemPosXMM>
+		<DispenserSystemPosYMM>0</DispenserSystemPosYMM>
+		<DispenserSystemPosZMM>0</DispenserSystemPosZMM>
+	</DispenserSettings>
+	<ProductSteps />
+</RecipeBody>

@@ -1,0 +1,23 @@
+2025-09-27-09:35:11 EtherCAT: Googol Technology ECAT Master driver 2024-03-08-42-MultiTask
+2025-09-27-09:35:11 EtherCAT: 1 master waiting for devices.
+2025-09-27-09:35:11 EtherCAT 0: expect 0 slave(s),actual  5 slave(s)
+2025-09-27-09:35:11 EtherCAT 0: 5 slave(s) responding
+2025-09-27-09:35:11 EtherCAT 0: Slave states: INIT .
+2025-09-27-09:35:11 EtherCAT 0: Scanning bus.
+2025-09-27-09:35:11 EtherCAT 0: Bus scanning completed in 260 ms.
+Start slave configure
+Config INFO: Start Config 5 ECAT slaves.
+2025-09-27-09:35:11 EtherCAT 0: Config each slave SDO config info ...
+2025-09-27-09:35:11 EtherCAT 0: Config each slave PDO sync info ...
+2025-09-27-09:35:11 EtherCAT 0: Registering PDO entries...
+2025-09-27-09:35:11 EtherCAT 0: pdo mapping in normal mode
+2025-09-27-09:35:11 EtherCAT 0: First pdo channel size is 228
+2025-09-27-09:35:11 EtherCAT 0: Need pdo channel num 1
+2025-09-27-09:35:11 EtherCAT 0: Activating master...
+2025-09-27-09:35:11 EtherCAT 0: Slave states: PREOP .
+2025-09-27-09:35:11 EtherCAT 0: Link is up.
+2025-09-27-09:35:13 EtherCAT 0: All slaves are in OP mode
+2025-09-27-09:35:13 EtherCAT 0: Slave states: OP .
+2025-09-27-09:36:24 EtherCAT 0: Releasing master...
+2025-09-27-09:36:24 EtherCAT 0: Released.
+2025-09-27-09:36:24 EtherCAT: Master module cleaned up.

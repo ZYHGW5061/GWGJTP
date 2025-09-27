@@ -1,0 +1,3 @@
+04/25/2025 15:28:20.758	Informational	DESKTOP-LBMEUDV/GWDieBonder.exe/Background logger thread	Log Manager Background		Background logging thread started
+04/25/2025 15:28:20.758	Informational	DESKTOP-LBMEUDV/GWDieBonder.exe/ATThread/LocalEventTask	LocalEventTask		Starting thread 'LocalEventTask'
+04/25/2025 15:28:20.789	Informational	DESKTOP-LBMEUDV/GWDieBonder.exe/ATThread/RemoteEventTask	RemoteEventTask		Starting thread 'RemoteEventTask'

@@ -1,0 +1,275 @@
+﻿<HardwareConfiguration>
+	<IsBondDirectLightMultiColor>true</IsBondDirectLightMultiColor>
+	<IsBondRingLightMultiColor>false</IsBondRingLightMultiColor>
+	<IsWaferDirectLightMultiColor>false</IsWaferDirectLightMultiColor>
+	<IsWaferRingLightMultiColor>false</IsWaferRingLightMultiColor>
+	<IsUplookDirectLightMultiColor>false</IsUplookDirectLightMultiColor>
+	<IsUplookRingLightMultiColor>false</IsUplookRingLightMultiColor>
+	<Stage RunningType="Actual">
+		<RemoteAddress>192.168.88.100</RemoteAddress>
+		<LoadWaferPosition X="50" Y="0" />
+		<MovingSpeed X="200" Y="200" />
+		<ReviewSpeed X="200" Y="200" />
+		<AreaCaptureFPS>110</AreaCaptureFPS>
+		<DriftSpeed>0.1</DriftSpeed>
+		<PreProcessPositionY>0</PreProcessPositionY>
+		<Axises>
+			<Axis RunningType="Actual" Type="BondX" Index="2" StageType="S" Smotheda="20000" Smothedj="100000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="500" MaxAxisSpeed="1100" Deceleration="3000" Acceleration="3000" SoftRightLimit="480" SoftLeftLimit="50" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="1" />
+			<Axis RunningType="Actual" Type="BondY" Index="1" StageType="S" Smotheda="20000" Smothedj="100000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="500" MaxAxisSpeed="1100" Deceleration="3000" Acceleration="3000" SoftRightLimit="364" SoftLeftLimit="72" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="1" />
+			<Axis RunningType="Actual" Type="BondZ" Index="3" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="200" MaxAxisSpeed="600" Deceleration="200" Acceleration="200" SoftRightLimit="-6" SoftLeftLimit="-130" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="1" />
+			<Axis RunningType="Simulated" Type="ChipPPT" Index="6" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="10" MediumAxisSpeed="20" HighAxisSpeed="40" AxisSpeed="20" MaxAxisSpeed="100" Deceleration="3000" Acceleration="3000" SoftRightLimit="200" SoftLeftLimit="-200" Smooth="0.5" SmoothTime="20" CirclePulse="131072" Lead="360" />
+			<Axis RunningType="Simulated" Type="PPtoolBankTheta" Index="7" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="210" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="5" />
+			<Axis RunningType="Simulated" Type="DippingGlue" Index="8" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="210" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="5" />
+			<Axis RunningType="Simulated" Type="TransportTrack1" Index="12" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="210" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="4000" Lead="5" />
+			<Axis RunningType="Simulated" Type="TransportTrack2" Index="11" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="210" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="4000" Lead="5" />
+			<Axis RunningType="Simulated" Type="TransportTrack3" Index="10" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="210" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="4000" Lead="5" />
+			<Axis RunningType="Simulated" Type="WaferTableX" Index="9" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="20" AxisSpeed="30" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="210" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="5" />
+			<Axis RunningType="Simulated" Type="WaferTableY" Index="13" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="20" AxisSpeed="30" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="260" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="5" />
+			<Axis RunningType="Simulated" Type="WaferTableZ" Index="14" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="20" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="1" SoftLeftLimit="-50" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="2" />
+			<Axis RunningType="Simulated" Type="WaferFilm" Index="15" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="1" SoftLeftLimit="-50" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="5" />
+			<Axis RunningType="Simulated" Type="WaferFinger" Index="16" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="1" SoftLeftLimit="-50" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="2" />
+			<Axis RunningType="Simulated" Type="WaferCassetteLift" Index="17" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="1" SoftLeftLimit="-50" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="2" />
+			<Axis RunningType="Simulated" Type="ESZ" Index="18" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="10" MaxAxisSpeed="50" Deceleration="1" Acceleration="1" SoftRightLimit="1" SoftLeftLimit="-50" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="2" />
+			<Axis RunningType="Simulated" Type="NeedleZ" Index="19" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="60" MediumAxisSpeed="80" HighAxisSpeed="200" AxisSpeed="120" MaxAxisSpeed="100" Deceleration="100" Acceleration="100" SoftRightLimit="0" SoftLeftLimit="-340" Smooth="0.5" SmoothTime="20" CirclePulse="4000" Lead="360" />
+			<Axis RunningType="Simulated" Type="NeedleSwitch" Index="20" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="20" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="361" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="360" />
+			<Axis RunningType="Simulated" Type="FilpToolTheta" Index="21" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="40" MediumAxisSpeed="60" HighAxisSpeed="80" AxisSpeed="20" MaxAxisSpeed="100" Deceleration="1" Acceleration="1" SoftRightLimit="361" SoftLeftLimit="-1" Smooth="0.5" SmoothTime="20" CirclePulse="10000" Lead="360" />
+			<Axis RunningType="Actual" Type="SubmountPPZ" Index="4" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="10" MediumAxisSpeed="20" HighAxisSpeed="40" AxisSpeed="40" MaxAxisSpeed="100" Deceleration="3000" Acceleration="3000" SoftRightLimit="200" SoftLeftLimit="-200" Smooth="0.5" SmoothTime="20" CirclePulse="1000" Lead="1" />
+			<Axis RunningType="Actual" Type="SubmountPPT" Index="5" StageType="None" Smotheda="1000" Smothedj="10000" LowAxisSpeed="10" MediumAxisSpeed="20" HighAxisSpeed="40" AxisSpeed="20" MaxAxisSpeed="100" Deceleration="3000" Acceleration="3000" SoftRightLimit="200" SoftLeftLimit="-200" Smooth="0.5" SmoothTime="20" CirclePulse="16384" Lead="360" />
+		</Axises>
+	</Stage>
+	<Cameras>
+		<Camera RunningType="Actual" IP="192.168.0.102" Port="20000" CameraPort="20000">
+			<CameraProducer>HIK</CameraProducer>
+			<CameraName>BondCamera</CameraName>
+			<CameraType>BondCamera</CameraType>
+			<ImageType>Grey</ImageType>
+			<DMAIndex>0</DMAIndex>
+			<TapGeometry>Geometry1X10_1Y</TapGeometry>
+			<SerialNumber>23155173</SerialNumber>
+			<WidthPixelSize>0.00173205254</WidthPixelSize>
+			<HeightPixelSize>0.00173857948</HeightPixelSize>
+			<Angle>0.000143891346</Angle>
+			<CameraInstallationAngle>0</CameraInstallationAngle>
+			<ImageSizeWidth>2048</ImageSizeWidth>
+			<ImageSizeHeight>1536</ImageSizeHeight>
+			<ExposureTime>20000</ExposureTime>
+			<Gain>10</Gain>
+			<FPS>38</FPS>
+		</Camera>
+		<Camera RunningType="Actual" IP="192.168.0.101" Port="20000" CameraPort="20000">
+			<CameraProducer>HIK</CameraProducer>
+			<CameraName>UplookingCamera</CameraName>
+			<CameraType>UplookingCamera</CameraType>
+			<ImageType>Grey</ImageType>
+			<DMAIndex>0</DMAIndex>
+			<TapGeometry>Geometry1X10_1Y</TapGeometry>
+			<SerialNumber>23155173</SerialNumber>
+			<WidthPixelSize>0.001771193</WidthPixelSize>
+			<HeightPixelSize>0.00175882468</HeightPixelSize>
+			<Angle>0.005166234</Angle>
+			<CameraInstallationAngle>0</CameraInstallationAngle>
+			<ImageSizeWidth>2048</ImageSizeWidth>
+			<ImageSizeHeight>1536</ImageSizeHeight>
+			<ExposureTime>25000</ExposureTime>
+			<Gain>15</Gain>
+			<FPS>32</FPS>
+		</Camera>
+		<Camera RunningType="Actual" IP="192.168.0.100" Port="20000" CameraPort="20000">
+			<CameraProducer>HIK</CameraProducer>
+			<CameraName>WaferCamera</CameraName>
+			<CameraType>WaferCamera</CameraType>
+			<ImageType>Grey</ImageType>
+			<DMAIndex>0</DMAIndex>
+			<TapGeometry>Geometry1X10_1Y</TapGeometry>
+			<SerialNumber>23155173</SerialNumber>
+			<WidthPixelSize>0.00355558586</WidthPixelSize>
+			<HeightPixelSize>0.003502837</HeightPixelSize>
+			<Angle>0.006207077</Angle>
+			<CameraInstallationAngle>0</CameraInstallationAngle>
+			<ImageSizeWidth>2048</ImageSizeWidth>
+			<ImageSizeHeight>1536</ImageSizeHeight>
+			<ExposureTime>20000</ExposureTime>
+			<Gain>10</Gain>
+			<FPS>38</FPS>
+		</Camera>
+	</Cameras>
+	<RingLightControllers>
+		<LEDController RunningType="Simulated">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>WaferRingField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="5" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>2</CommunicatorID>
+			<ChannelNumber>1</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>BondRingField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="5" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>2</CommunicatorID>
+			<ChannelNumber>2</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>LookupRingField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="5" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>2</CommunicatorID>
+			<ChannelNumber>3</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+	</RingLightControllers>
+	<DirectLightControllers>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>WaferDirectField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="5" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>2</CommunicatorID>
+			<ChannelNumber>1</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>WaferDirectRedField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>1</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>WaferDirectGreenField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>2</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>WaferDirectBlueField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>3</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Simulated">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>BondDirectField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>3</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>BondDirectRedField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>4</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>BondDirectGreenField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>5</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>BondDirectBlueField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>1</CommunicatorID>
+			<ChannelNumber>6</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+		<LEDController RunningType="Actual">
+			<LightProducer>KOMA</LightProducer>
+			<LightFieldPosition>LookupDirectField</LightFieldPosition>
+			<CommunicationType>SerialPort</CommunicationType>
+			<IPAddress>10.0.1.168</IPAddress>
+			<Port>5001</Port>
+			<SerialCommunicator Port="2" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="0" />
+			<CommunicatorID>2</CommunicatorID>
+			<ChannelNumber>4</ChannelNumber>
+			<MinIntensity>0</MinIntensity>
+			<MaxIntensity>240</MaxIntensity>
+			<ExposureMonitor ExposureThreshold="10000" CurExposureCounter="0" Enabled="true" />
+		</LEDController>
+	</DirectLightControllers>
+	<Lenses>
+		<Lens UserCamera="BondCamera" CoarseFocusValue="0.838" CalibratedMag="0.0035962" StandardCalibratedMag="0.003" />
+		<Lens UserCamera="UplookingCamera" CoarseFocusValue="0.838" CalibratedMag="0.00306" StandardCalibratedMag="0.003" />
+	</Lenses>
+	<PowerController RunningType="Simulated">
+		<ControllerProducer>Default</ControllerProducer>
+		<SerialCommunicator Port="3" StopBits="One" Parity="None" DataBits="8" BaudRate="38400" DeviceAddress="0" />
+	</PowerController>
+	<DispensingMachineController RunningType="Actual">
+		<SerialCommunicator Port="6" StopBits="One" Parity="None" DataBits="8" BaudRate="38400" DeviceAddress="1" />
+	</DispensingMachineController>
+	<LaserSensorController RunningType="Actual">
+		<LaserProducer>PHOSKEY</LaserProducer>
+		<SerialCommunicator Port="3" StopBits="One" Parity="None" DataBits="8" BaudRate="38400" DeviceAddress="1" />
+	</LaserSensorController>
+	<DynamometerController RunningType="Actual">
+		<DynamometerProducer>RLD</DynamometerProducer>
+		<SerialCommunicator Port="4" StopBits="One" Parity="None" DataBits="8" BaudRate="9600" DeviceAddress="1" />
+	</DynamometerController>
+</HardwareConfiguration>

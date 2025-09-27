@@ -1,0 +1,3 @@
+02/28/2025 09:31:36.746	Informational	ZYH/GWDieBonder.exe/Background logger thread	Log Manager Background		Background logging thread started
+02/28/2025 09:31:36.747	Informational	ZYH/GWDieBonder.exe/ATThread/LocalEventTask	LocalEventTask		Starting thread 'LocalEventTask'
+02/28/2025 09:31:36.749	Informational	ZYH/GWDieBonder.exe/ATThread/RemoteEventTask	RemoteEventTask		Starting thread 'RemoteEventTask'

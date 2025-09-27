@@ -1,0 +1,877 @@
+﻿<SystemConfiguration>
+	<SystemDefaultDirectory>C:\GW\</SystemDefaultDirectory>
+	<SystemGUIType>
+		<CameraWindowHeight>0</CameraWindowHeight>
+		<CameraWindowWidth>0</CameraWindowWidth>
+	</SystemGUIType>
+	<SystemRunningType>Actual</SystemRunningType>
+	<SystemRole>System_Master</SystemRole>
+	<SystemMode>Eutectic</SystemMode>
+	<JobConfig>
+		<RunningType>Actual</RunningType>
+		<RawDataSavingPath>D:\GuWell\</RawDataSavingPath>
+		<SQliteDataSavingPath>D:\GWWell\Logs\SQLiteData\</SQliteDataSavingPath>
+		<RecognizeFailSavingPath>D:\GuWell\</RecognizeFailSavingPath>
+		<RecognizeSuccessSavingPath>D:\GuWell\</RecognizeSuccessSavingPath>
+		<EnableMarathon>false</EnableMarathon>
+		<RecogniseResulSaveOption>SaveNG</RecogniseResulSaveOption>
+		<EnableVaccumConfirm>false</EnableVaccumConfirm>
+		<IsSlowSpeedRun>false</IsSlowSpeedRun>
+		<BreakVaccumDelayMsAfterEutectic>0</BreakVaccumDelayMsAfterEutectic>
+		<CurChipNGNumMax>4</CurChipNGNumMax>
+		<WaferQuickMode>true</WaferQuickMode>
+		<IsTransport>false</IsTransport>
+		<TotalBondCounter>0</TotalBondCounter>
+		<DispenserCounter>0</DispenserCounter>
+		<IsComponentCalibrationAfterPP>false</IsComponentCalibrationAfterPP>
+		<CurPPtoolName />
+		<IsLaserScanningHeight>false</IsLaserScanningHeight>
+	</JobConfig>
+	<PositioningConfig>
+		<BondOrigion X="179.21" Y="126.938" Z="128.802" Theta="0" />
+		<TrackOrigion X="179.21" Y="126.938" Z="128.802" Theta="0" />
+		<TrackLaserSensorOrigion X="50.243" Y="90.07" Z="132.947" Theta="0" />
+		<TrackChipPPOrigion X="214.265" Y="117.278" Z="115.797" Theta="0" />
+		<TrackSubmountPPOrigion X="214.265" Y="117.278" Z="115.797" Theta="0" />
+		<TrackEpoxtOrigion X="0" Y="0" Z="0" Theta="0" />
+		<TrackEpoxtSpotCoordinate X="194.2494" Y="140.216" Z="124.05390000000001" Theta="0" />
+		<TrackBondCameraToEpoxtSpotCoordinate X="143.6646" Y="116.0724" Z="132.78130000000002" Theta="0" />
+		<EpoxtToDippingglueCoordinate X="233.556" Y="277.543" Z="113.569" Theta="0" />
+		<TrackLaserSensorZ>82.068</TrackLaserSensorZ>
+		<WaferCameraOrigion X="264.781" Y="85.484" Z="32.73" Theta="0" />
+		<WaferLaserSensorOrigion X="0" Y="0" Z="0" Theta="0" />
+		<WaferChipPPOrigion X="0" Y="0" Z="0" Theta="0" />
+		<WaferSubmountPPOrigion X="0" Y="0" Z="0" Theta="0" />
+		<WaferLaserSensorZ>0</WaferLaserSensorZ>
+		<LookupCameraOrigion X="436.612" Y="95.442" Z="146.286" Theta="0" />
+		<CalibrationTableOrigion X="397.945" Y="120.796" Z="6.389" Theta="0" />
+		<LookupChipPPOrigion X="472.059" Y="84.965" Z="132.849" Theta="0" />
+		<LookupSubmountPPOrigion X="472.059" Y="84.965" Z="132.849" Theta="0" />
+		<LookupLaserSensorOrigion X="361.027" Y="79.283" Z="130.545" Theta="0" />
+		<BondPosition4LoadPP X="0" Y="0" Z="0" Theta="0" />
+		<WaferOrigion X="15.758" Y="-3.573" Z="-14.473" Theta="0" />
+		<BondSafeLocation X="271" Y="262" Z="142" Theta="0" />
+		<EutecticWeldingLocation X="379.211" Y="120.5" Z="6.6587" Theta="0" />
+		<EutecticWeldingChipPPLocation X="0" Y="0" Z="0" Theta="0" />
+		<EutecticWeldingSubmountPPLocation X="0" Y="0" Z="0" Theta="0" />
+		<EutecticWeldingLaserSensorLocation X="0" Y="0" Z="0" Theta="0" />
+		<SubmountPPFreeZ>0</SubmountPPFreeZ>
+		<SubmountPPWorkZ>5</SubmountPPWorkZ>
+		<ChipPPOrigion X="0" Y="0" Z="0" Theta="0" />
+		<SubmountPPOrigion X="0" Y="0" Z="0" Theta="0" />
+		<BondChipOrigion X="0" Y="0" Z="0" Theta="0" />
+		<BondSubmountOrigion X="0" Y="0" Z="0" Theta="0" />
+		<BondPosition X="0" Y="0" Z="0" Theta="0" />
+		<CuttingPosition X="0" Y="0" Z="0" Theta="0" />
+		<AbandonMaterialPosition X="319" Y="283" Z="148" Theta="0" />
+		<ESZSafeZoneofWaferTablePoint1>
+			<X>1</X>
+			<Y>2</Y>
+		</ESZSafeZoneofWaferTablePoint1>
+		<ESZSafeZoneofWaferTablePoint2>
+			<X>3</X>
+			<Y>4</Y>
+		</ESZSafeZoneofWaferTablePoint2>
+		<ESZSafeZoneofWaferTablePoint3>
+			<X>5</X>
+			<Y>6</Y>
+		</ESZSafeZoneofWaferTablePoint3>
+		<ESZWariningPos>0.004</ESZWariningPos>
+		<BondZWariningPos>138.193</BondZWariningPos>
+		<BondXYSafeRangeForBondZ>
+			<X>5</X>
+			<Y>5</Y>
+		</BondXYSafeRangeForBondZ>
+		<ChipPPPosBracket />
+	</PositioningConfig>
+	<SystemCalibrationConfig>
+		<BMCPPtoolParam>
+			<UsedPP>ChipPP</UsedPP>
+			<PPtoolName>PPtool2</PPtoolName>
+			<ZRmode>false</ZRmode>
+			<ZRWorkParameters>
+				<speedPos>5</speedPos>
+				<keepTime>1000</keepTime>
+				<switchPos>5</switchPos>
+				<backPos>5</backPos>
+				<speed>20</speed>
+				<firstSpeed>5</firstSpeed>
+				<secondSpeed>5</secondSpeed>
+				<currentLimit>30</currentLimit>
+			</ZRWorkParameters>
+			<WorkHeight>-7.58</WorkHeight>
+			<PPToolZero>115.797</PPToolZero>
+			<PickupStress>0</PickupStress>
+			<PlaceStress>0</PlaceStress>
+			<IsUseNeedle>false</IsUseNeedle>
+			<NeedleUpHeight>0</NeedleUpHeight>
+			<NeedleSpeed>0</NeedleSpeed>
+			<DelayMSForVaccum>800</DelayMSForVaccum>
+			<DelayMSForPlace>800</DelayMSForPlace>
+			<BreakVaccumTimespanMS>500</BreakVaccumTimespanMS>
+			<SlowTravelBeforePickupMM>2</SlowTravelBeforePickupMM>
+			<SlowSpeedBeforePickup>3</SlowSpeedBeforePickup>
+			<SlowTravelAfterPickupMM>2</SlowTravelAfterPickupMM>
+			<SlowSpeedAfterPickup>3</SlowSpeedAfterPickup>
+			<UpDistanceMMAfterPicked>10</UpDistanceMMAfterPicked>
+		</BMCPPtoolParam>
+		<BMCtimes>1000</BMCtimes>
+		<BMCdelaytime>10</BMCdelaytime>
+		<BondIdentifyBMCSpotNum>2</BondIdentifyBMCSpotNum>
+		<BondIdentifyBMCNum>0</BondIdentifyBMCNum>
+		<BondIdentifyCalibrationTableMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>117</DirectRedLightintensity>
+			<DirectGreenLightintensity>55</DirectGreenLightintensity>
+			<DirectBlueLightintensity>48</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyCalibrationTableMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyCalibrationTableMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-70</MinAngle>
+			<MaxAngle>70</MaxAngle>
+			<TemplateRoi X="906" Y="656" Width="234" Height="224" />
+			<MaskRoi X="0" Y="0" Width="0" Height="0" />
+			<SearchRoi X="58" Y="48" Width="1930" Height="1440" />
+			<MaskSetting />
+		</BondIdentifyCalibrationTableMatch>
+		<BondIdentifyBMCMatch>
+			<BondTablePositionOfCreatePattern X="274.711" Y="174.584" Z="119.793" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>8</DirectRedLightintensity>
+			<DirectGreenLightintensity>8</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyBMCMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyBMCMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="778" Y="528" Width="490" Height="480" />
+			<SearchRoi X="58" Y="48" Width="1930" Height="1440" />
+			<MaskSetting />
+		</BondIdentifyBMCMatch>
+		<BondIdentifyBMCMatch2>
+			<BondTablePositionOfCreatePattern X="266.688" Y="166.606" Z="119.793" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>4</DirectRedLightintensity>
+			<DirectGreenLightintensity>8</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyBMCMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyBMCMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="778" Y="528" Width="490" Height="480" />
+			<SearchRoi X="106" Y="128" Width="1834" Height="1280" />
+			<MaskSetting />
+		</BondIdentifyBMCMatch2>
+		<BondIdentifyBMCMatchoffset X="0" Y="0" Z="0" Theta="0" />
+		<UplookingIdentifyBMCSpotNum>2</UplookingIdentifyBMCSpotNum>
+		<UplookingIdentifyBMCNum>0</UplookingIdentifyBMCNum>
+		<UplookingIdentifyBMCMatch>
+			<BondTablePositionOfCreatePattern X="390.152" Y="88.246" Z="135.592" Theta="0.035251770168542862" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>254</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifyBMCMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifyBMCMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="762" Y="512" Width="522" Height="512" />
+			<SearchRoi X="42" Y="48" Width="1962" Height="1440" />
+			<MaskSetting />
+		</UplookingIdentifyBMCMatch>
+		<UplookingIdentifyBMCMatch2>
+			<BondTablePositionOfCreatePattern X="413.50079026797135" Y="92.473331900015438" Z="135.592" Theta="-0.019723571836948395" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>254</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifyBMCMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifyBMCMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="762" Y="512" Width="522" Height="512" />
+			<SearchRoi X="74" Y="96" Width="1898" Height="1344" />
+			<MaskSetting />
+		</UplookingIdentifyBMCMatch2>
+		<UplookingIdentifyBMCLineFind>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<UpEdgeScore>0</UpEdgeScore>
+			<DownEdgeScore>0</DownEdgeScore>
+			<LeftEdgeScore>0</LeftEdgeScore>
+			<RightEdgeScore>0</RightEdgeScore>
+			<UpEdgeRoi X="0" Y="0" Width="0" Height="0" />
+			<DownEdgeRoi X="0" Y="0" Width="0" Height="0" />
+			<LeftEdgeRoi X="0" Y="0" Width="0" Height="0" />
+			<RightEdgeRoi X="0" Y="0" Width="0" Height="0" />
+			<MaskSetting />
+		</UplookingIdentifyBMCLineFind>
+		<UplookingIdentifyBMCMatchoffset X="409.48074662558969" Y="88.496121118925828" Z="132.7301" Theta="45.289817334066527" />
+		<BondIdentifyBMCSubstrateSpotNum>2</BondIdentifyBMCSubstrateSpotNum>
+		<BondIdentifyBMCSubstrateNum>0</BondIdentifyBMCSubstrateNum>
+		<BondIdentifyBMCSubstrateMatch>
+			<BondTablePositionOfCreatePattern X="274.712" Y="174.59" Z="118.835" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>254</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyBMCSubstrateMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyBMCSubstrateMatch/Run.xml</Runxml>
+			<Score>0.38</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="714" Y="464" Width="618" Height="608" />
+			<SearchRoi X="42" Y="64" Width="1962" Height="1408" />
+			<MaskSetting />
+		</BondIdentifyBMCSubstrateMatch>
+		<BondIdentifyBMCSubstrateMatch2>
+			<BondTablePositionOfCreatePattern X="266.689" Y="166.61" Z="118.835" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>254</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyBMCSubstrateMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyBMCSubstrateMatch/Run.xml</Runxml>
+			<Score>0.38</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="714" Y="464" Width="618" Height="608" />
+			<SearchRoi X="106" Y="96" Width="1834" Height="1344" />
+			<MaskSetting />
+		</BondIdentifyBMCSubstrateMatch2>
+		<BondIdentifyBMCSubstrateMatchoffset X="0" Y="0" Z="0" Theta="0" />
+		<BondIdentifyTrackOrigionArrayRowNum>3</BondIdentifyTrackOrigionArrayRowNum>
+		<BondIdentifyTrackOrigionArrayColNum>3</BondIdentifyTrackOrigionArrayColNum>
+		<BondIdentifyTrackOrigionArrayWidthRange>1.8</BondIdentifyTrackOrigionArrayWidthRange>
+		<BondIdentifyTrackOrigionArrayHeightRange>1</BondIdentifyTrackOrigionArrayHeightRange>
+		<BondIdentifyBondOrigionNum>0</BondIdentifyBondOrigionNum>
+		<BondIdentifyBondOrigionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>11</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyBondOrigionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyBondOrigionMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="826" Y="576" Width="394" Height="384" />
+			<SearchRoi X="42" Y="32" Width="1962" Height="1440" />
+			<MaskSetting />
+		</BondIdentifyBondOrigionMatch>
+		<BondIdentifyTrackOrigionNum>0</BondIdentifyTrackOrigionNum>
+		<BondIdentifyTrackOrigionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>13</DirectRedLightintensity>
+			<DirectGreenLightintensity>10</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyTrackOrigionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyTrackOrigionMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-90</MinAngle>
+			<MaxAngle>90</MaxAngle>
+			<TemplateRoi X="826" Y="576" Width="394" Height="384" />
+			<SearchRoi X="26" Y="32" Width="1994" Height="1472" />
+			<MaskSetting />
+		</BondIdentifyTrackOrigionMatch>
+		<BondIdentifyWaferCameraOrigionNum>0</BondIdentifyWaferCameraOrigionNum>
+		<BondIdentifyWaferCameraOrigionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>15</DirectRedLightintensity>
+			<DirectGreenLightintensity>10</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyWaferCameraOrigionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyWaferCameraOrigionMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="794" Y="544" Width="458" Height="448" />
+			<SearchRoi X="42" Y="48" Width="1962" Height="1440" />
+			<MaskSetting />
+		</BondIdentifyWaferCameraOrigionMatch>
+		<BondIdentifyLookupCameraOrigionNum>0</BondIdentifyLookupCameraOrigionNum>
+		<BondIdentifyLookupCameraOrigionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>20</DirectRedLightintensity>
+			<DirectGreenLightintensity>10</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyLookupCameraOrigionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyLookupCameraOrigionMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="826" Y="576" Width="394" Height="384" />
+			<SearchRoi X="42" Y="64" Width="1962" Height="1408" />
+			<MaskSetting />
+		</BondIdentifyLookupCameraOrigionMatch>
+		<WaferIdentifyWaferOrigionArrayRowNum>3</WaferIdentifyWaferOrigionArrayRowNum>
+		<WaferIdentifyWaferOrigionArrayColNum>3</WaferIdentifyWaferOrigionArrayColNum>
+		<WaferIdentifyWaferOrigionArrayWidthRange>3</WaferIdentifyWaferOrigionArrayWidthRange>
+		<WaferIdentifyWaferOrigionArrayHeightRange>2</WaferIdentifyWaferOrigionArrayHeightRange>
+		<WaferIdentifyWaferOrigionNum>0</WaferIdentifyWaferOrigionNum>
+		<WaferIdentifyWaferOrigionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>220</DirectLightintensity>
+			<DirectRedLightintensity>220</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/WaferIdentifyWaferOrigionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/WaferIdentifyWaferOrigionMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-90</MinAngle>
+			<MaxAngle>90</MaxAngle>
+			<TemplateRoi X="906" Y="640" Width="234" Height="256" />
+			<SearchRoi X="42" Y="32" Width="1962" Height="1472" />
+			<MaskSetting />
+		</WaferIdentifyWaferOrigionMatch>
+		<UplookingIdentifyBond1Num>0</UplookingIdentifyBond1Num>
+		<UplookingIdentifyBond1Match>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>216</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifyBond1Match/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifyBond1Match/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-143</MinAngle>
+			<MaxAngle>143</MaxAngle>
+			<TemplateRoi X="714" Y="448" Width="618" Height="640" />
+			<MaskRoi X="0" Y="0" Width="0" Height="0" />
+			<SearchRoi X="26" Y="32" Width="1994" Height="1472" />
+			<MaskSetting />
+		</UplookingIdentifyBond1Match>
+		<UplookingIdentifyBondArrayRowNum>3</UplookingIdentifyBondArrayRowNum>
+		<UplookingIdentifyBondArrayColNum>3</UplookingIdentifyBondArrayColNum>
+		<UplookingIdentifyBondArrayWidthRange>1.8</UplookingIdentifyBondArrayWidthRange>
+		<UplookingIdentifyBondArrayHeightRange>1</UplookingIdentifyBondArrayHeightRange>
+		<UplookingIdentifyBond2Num>0</UplookingIdentifyBond2Num>
+		<UplookingIdentifyBond2Match>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifyBond2Match/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifyBond2Match/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</UplookingIdentifyBond2Match>
+		<UplookingIdentifyLaserSensorMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifyLaserSensorMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifyLaserSensorMatch/Run.xml</Runxml>
+			<Score>0.4</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="362" Y="224" Width="1322" Height="1088" />
+			<MaskRoi X="0" Y="0" Width="0" Height="0" />
+			<SearchRoi X="154" Y="64" Width="1738" Height="1408" />
+			<MaskSetting />
+		</UplookingIdentifyLaserSensorMatch>
+		<BondIdentifyEutecticWeldingNum>0</BondIdentifyEutecticWeldingNum>
+		<BondIdentifyEutecticWeldingMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyEutecticWeldingMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyEutecticWeldingMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</BondIdentifyEutecticWeldingMatch>
+		<BondIdentifySubmountMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifySubmountMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifySubmountMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</BondIdentifySubmountMatch>
+		<BondIdentifyChipMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>240</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyChipMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyChipMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</BondIdentifyChipMatch>
+		<UplookingIdentifySubmountMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifySubmountMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifySubmountMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</UplookingIdentifySubmountMatch>
+		<UplookingIdentifyChipMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>SingleR</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/UplookingIdentifyChipMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/UplookingIdentifyChipMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</UplookingIdentifyChipMatch>
+		<BondIdentifyBondPositionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyBondPositionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyBondPositionMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</BondIdentifyBondPositionMatch>
+		<BondIdentifyCuttingPositionMatch>
+			<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+			<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+			<CameraZWorkPosition>0</CameraZWorkPosition>
+			<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+			<OrigionAngle>0</OrigionAngle>
+			<RingLightintensity>0</RingLightintensity>
+			<DirectLightType>RGB</DirectLightType>
+			<DirectLightintensity>0</DirectLightintensity>
+			<DirectRedLightintensity>0</DirectRedLightintensity>
+			<DirectGreenLightintensity>0</DirectGreenLightintensity>
+			<DirectBlueLightintensity>0</DirectBlueLightintensity>
+			<Templatexml>Config/SystemConfiguration/BondIdentifyCuttingPositionMatch/Template.contourmxml</Templatexml>
+			<Runxml>Config/SystemConfiguration/BondIdentifyCuttingPositionMatch/Run.xml</Runxml>
+			<Score>0.5</Score>
+			<MinAngle>-45</MinAngle>
+			<MaxAngle>45</MaxAngle>
+			<TemplateRoi X="682" Y="512" Width="682" Height="512" />
+			<SearchRoi X="24" Y="18" Width="2000" Height="1500" />
+			<MaskSetting />
+		</BondIdentifyCuttingPositionMatch>
+	</SystemCalibrationConfig>
+	<CalibrationConfig>
+		<ChipPPPosCompensateCoordinate1 X="409.88230000000004" Y="88.3177" Z="131.5969" Theta="0" />
+		<ChipPPPosCompensateCoordinate2 X="409.78310000000005" Y="88.097400000000007" Z="131.5969" Theta="0" />
+		<SubmountPPPosCompensateCoordinate1 X="472.03" Y="86.945" Z="140.101" Theta="0" />
+		<SubmountPPPosCompensateCoordinate2 X="472.03" Y="86.945" Z="140.101" Theta="0" />
+	</CalibrationConfig>
+	<ESUpPosition>0</ESUpPosition>
+	<BondZPos2ActiveXYSafeProtect>0</BondZPos2ActiveXYSafeProtect>
+	<ESZPos2ActiveXYSafeProtect>0</ESZPos2ActiveXYSafeProtect>
+	<ESDownPosition>0</ESDownPosition>
+	<PPToolSettings>
+		<PPToolSettings>
+			<Name>PPtool1</Name>
+			<EnumPPtool>PPtool1</EnumPPtool>
+			<AltimetryOnMark>115.797</AltimetryOnMark>
+			<StageAxisTheta>ChipPPT</StageAxisTheta>
+			<StageAxisZ>None</StageAxisZ>
+			<PPFreeZ>0</PPFreeZ>
+			<PPWorkZ>0</PPWorkZ>
+			<PPVaccumSwitch>ChipPPVaccumSwitch</PPVaccumSwitch>
+			<PPBlowSwitch>ChipPPBlowSwitch</PPBlowSwitch>
+			<PPVaccumNormally>ChipPPVaccumNormally</PPVaccumNormally>
+			<UplookingIdentifyPPtoolMatch>
+				<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+				<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+				<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+				<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+				<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+				<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+				<CameraZWorkPosition>0</CameraZWorkPosition>
+				<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+				<OrigionAngle>0</OrigionAngle>
+				<RingLightintensity>230</RingLightintensity>
+				<DirectLightType>SingleR</DirectLightType>
+				<DirectLightintensity>0</DirectLightintensity>
+				<DirectRedLightintensity>0</DirectRedLightintensity>
+				<DirectGreenLightintensity>0</DirectGreenLightintensity>
+				<DirectBlueLightintensity>0</DirectBlueLightintensity>
+				<Templatexml>Config/SystemConfiguration/PPTool/PPtool1/UplookingIdentifyPPtoolMatch/Template.contourmxml</Templatexml>
+				<Runxml>Config/SystemConfiguration/PPTool/PPtool1/UplookingIdentifyPPtoolMatch/Run.xml</Runxml>
+				<Score>0.4</Score>
+				<MinAngle>-80</MinAngle>
+				<MaxAngle>80</MaxAngle>
+				<TemplateRoi X="714" Y="464" Width="618" Height="608" />
+				<MaskRoi X="0" Y="0" Width="0" Height="0" />
+				<SearchRoi X="26" Y="32" Width="1994" Height="1408" />
+				<MaskSetting />
+			</UplookingIdentifyPPtoolMatch>
+			<PPAndUCtoolOffset X="0" Y="0" Z="0" Theta="0" />
+			<LookupCameraOrigion X="456.878" Y="97.599" Z="142.023" Theta="0" />
+			<LookuptoPPOrigion X="409.8387" Y="88.3015" Z="131.597" Theta="0" />
+			<PPosCompensateCoordinate1 X="409.8831" Y="88.1098" Z="131.5971" Theta="0" />
+			<PPosCompensateCoordinate2 X="409.7643" Y="88.2801" Z="131.59730000000002" Theta="0" />
+			<ChipPPPosBracket X="0" Y="0" Z="0" Theta="0" />
+			<BracketIndex>0</BracketIndex>
+			<PPESAltimetryParameter>
+				<PPSystemPosition>0</PPSystemPosition>
+				<ESStagePosition>0</ESStagePosition>
+			</PPESAltimetryParameter>
+			<RotationTablePos4LoadPP>0</RotationTablePos4LoadPP>
+		</PPToolSettings>
+		<PPToolSettings>
+			<Name>PPtool2</Name>
+			<EnumPPtool>PPtool2</EnumPPtool>
+			<AltimetryOnMark>115.797</AltimetryOnMark>
+			<StageAxisTheta>SubmountPPT</StageAxisTheta>
+			<StageAxisZ>SubmountPPZ</StageAxisZ>
+			<PPFreeZ>0</PPFreeZ>
+			<PPWorkZ>5</PPWorkZ>
+			<PPVaccumSwitch>ChipPPVaccumSwitch</PPVaccumSwitch>
+			<PPBlowSwitch>ChipPPBlowSwitch</PPBlowSwitch>
+			<PPVaccumNormally>ChipPPVaccumNormally</PPVaccumNormally>
+			<UplookingIdentifyPPtoolMatch>
+				<BondTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+				<PositionOfMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+				<PatternOffsetWithMaterialCenter X="0" Y="0" Z="0" Theta="0" />
+				<WaferTablePositionOfCreatePattern X="0" Y="0" Z="0" Theta="0" />
+				<BondTablePosition X="0" Y="0" Z="0" Theta="0" />
+				<WaferTablePosition X="0" Y="0" Z="0" Theta="0" />
+				<CameraZWorkPosition>0</CameraZWorkPosition>
+				<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+				<OrigionAngle>0</OrigionAngle>
+				<RingLightintensity>254</RingLightintensity>
+				<DirectLightType>SingleR</DirectLightType>
+				<DirectLightintensity>33</DirectLightintensity>
+				<DirectRedLightintensity>0</DirectRedLightintensity>
+				<DirectGreenLightintensity>0</DirectGreenLightintensity>
+				<DirectBlueLightintensity>0</DirectBlueLightintensity>
+				<Templatexml>Config/SystemConfiguration/PPTool/PPtool2/UplookingIdentifyPPtoolMatch/Template.contourmxml</Templatexml>
+				<Runxml>Config/SystemConfiguration/PPTool/PPtool2/UplookingIdentifyPPtoolMatch/Run.xml</Runxml>
+				<Score>0.4</Score>
+				<MinAngle>-45</MinAngle>
+				<MaxAngle>45</MaxAngle>
+				<TemplateRoi X="714" Y="464" Width="618" Height="608" />
+				<SearchRoi X="26" Y="32" Width="1994" Height="1408" />
+				<MaskSetting />
+			</UplookingIdentifyPPtoolMatch>
+			<PPAndUCtoolOffset X="0" Y="0" Z="0" Theta="0" />
+			<LookupCameraOrigion X="436.612" Y="95.442" Z="146.286" Theta="0" />
+			<LookuptoPPOrigion X="472.059" Y="84.965" Z="132.849" Theta="0" />
+			<PPosCompensateCoordinate1 X="472.059" Y="84.965" Z="132.849" Theta="0" />
+			<PPosCompensateCoordinate2 X="472.059" Y="84.965" Z="132.849" Theta="0" />
+			<ChipPPPosBracket X="0" Y="0" Z="0" Theta="0" />
+			<BracketIndex>0</BracketIndex>
+			<PPESAltimetryParameter>
+				<PPSystemPosition>0</PPSystemPosition>
+				<ESStagePosition>0</ESStagePosition>
+			</PPESAltimetryParameter>
+			<RotationTablePos4LoadPP>0</RotationTablePos4LoadPP>
+		</PPToolSettings>
+	</PPToolSettings>
+	<ESToolSettings>
+		<ESToolSettings>
+			<Name>20250415</Name>
+			<ESBasePosition>0</ESBasePosition>
+			<NeedleZeorPosition>47.61</NeedleZeorPosition>
+			<NeedleCenter X="-1.74" Y="-0.031" Z="0" Theta="0" />
+			<BondIdentifyNeedleCenter X="247.701" Y="85.228" Z="0" Theta="0" />
+			<ESZStagePosWhenMeasureHeight>-26.5218</ESZStagePosWhenMeasureHeight>
+			<ESZToplateHigherValueThanMarkTopplateWhenMeasureESZHeight>-55.4239</ESZToplateHigherValueThanMarkTopplateWhenMeasureESZHeight>
+			<LaserSensorValueWhenMeasureESZHeight>0</LaserSensorValueWhenMeasureESZHeight>
+		</ESToolSettings>
+	</ESToolSettings>
+	<DispenserSettings>
+		<DispenserSettings>
+			<Name>20250801</Name>
+			<IsCompleted>true</IsCompleted>
+			<PredispensingMode>Off</PredispensingMode>
+			<DispensingMode>Dispensing</DispensingMode>
+			<DispensingCount>1</DispensingCount>
+			<PredispensingCount>0</PredispensingCount>
+			<PredispensingIntervalMinute>0</PredispensingIntervalMinute>
+			<PredispensingIntervalSecond>0</PredispensingIntervalSecond>
+			<PredispensingOffsetXMM>0</PredispensingOffsetXMM>
+			<PredispensingOffsetYMM>0</PredispensingOffsetYMM>
+			<DispenserSystemPosXMM>0.0047</DispenserSystemPosXMM>
+			<DispenserSystemPosYMM>-0.0264</DispenserSystemPosYMM>
+			<DispenserSystemPosZMM>-24.8064</DispenserSystemPosZMM>
+			<DispenserPosOffsetXWithBondCamera>-50.882</DispenserPosOffsetXWithBondCamera>
+			<DispenserPosOffsetYWithBondCamera>23.9169</DispenserPosOffsetYWithBondCamera>
+			<TrackEpoxtSpotCoordinate X="200.16420000000002" Y="139.70080000000002" Z="123.97680000000001" Theta="0" />
+			<TrackBondCameraToEpoxtSpotCoordinate X="149.28220000000002" Y="115.7839" Z="132.793" Theta="0" />
+			<EpoxtToDippingglueCoordinate X="233.556" Y="277.543" Z="113.569" Theta="0" />
+		</DispenserSettings>
+	</DispenserSettings>
+	<TuningTimeMS>200</TuningTimeMS>
+	<OpenCoolAirDelayMS>0</OpenCoolAirDelayMS>
+	<WaferSlotCount>8</WaferSlotCount>
+</SystemConfiguration>

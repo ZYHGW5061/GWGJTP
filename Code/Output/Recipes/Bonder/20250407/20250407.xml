@@ -1,0 +1,108 @@
+﻿<RecipeBody RecipeName="20250407">
+	<SubstrateInfos>
+		<IsMultiSubstrates>false</IsMultiSubstrates>
+		<IsMultiModules>true</IsMultiModules>
+		<IsPositionModules>true</IsPositionModules>
+		<PositionModulePointCount>1</PositionModulePointCount>
+		<PositionSubstratePointCount>2</PositionSubstratePointCount>
+		<IsMaterialInfoSettingsComplete>true</IsMaterialInfoSettingsComplete>
+		<IsMaterialPositionSettingsComplete>false</IsMaterialPositionSettingsComplete>
+		<IsMaterialPPSettingsComplete>false</IsMaterialPPSettingsComplete>
+		<IsMaterialMapSettingsComplete>false</IsMaterialMapSettingsComplete>
+		<IsMaterialAccuracySettingsComplete>false</IsMaterialAccuracySettingsComplete>
+		<MarkPoint X="0" Y="0" Z="0" Theta="0" />
+		<FirstSubstrateLocation X="0" Y="0" Z="0" Theta="0" />
+		<SubstrateCoordinateHomePoint X="-195.48890686035156" Y="87.900924682617188" Z="0" Theta="0" />
+		<MaterialType>Substrate</MaterialType>
+		<WidthMM>98.8787</WidthMM>
+		<HeightMM>42.8167</HeightMM>
+		<PitchColumnMM>0</PitchColumnMM>
+		<PitchRowMM>0</PitchRowMM>
+		<ThicknessMM>0</ThicknessMM>
+		<RowCount>0</RowCount>
+		<ColumnCount>0</ColumnCount>
+		<ModuleWidthMM>0</ModuleWidthMM>
+		<ModuleHeightMM>0</ModuleHeightMM>
+		<ModulePitchColumnMM>0</ModulePitchColumnMM>
+		<ModulePitchRowMM>0</ModulePitchRowMM>
+		<ModuleRowCount>0</ModuleRowCount>
+		<ModuleColumnCount>0</ModuleColumnCount>
+		<CarrierType>Wafer</CarrierType>
+		<CarrierThicknessMM>0</CarrierThicknessMM>
+		<WaferThickness>0</WaferThickness>
+		<PositionSustrateVisionParameters>
+			<IsActive>false</IsActive>
+			<IsCompleted>false</IsCompleted>
+			<VisionPositionUsedCamera>None</VisionPositionUsedCamera>
+			<VisionPositionMethod>PatternSearch</VisionPositionMethod>
+			<AccuracyMethod>None</AccuracyMethod>
+			<AccuracyVisionPositionMethod>PatternSearch</AccuracyVisionPositionMethod>
+			<ShapeMatchConfigs />
+			<CircleSearchConfigs />
+			<EdgeSearchConfigs />
+		</PositionSustrateVisionParameters>
+		<PositionSustrateMarkVisionParameters>
+			<VisionParameters>
+				<IsActive>false</IsActive>
+				<IsCompleted>false</IsCompleted>
+				<VisionPositionUsedCamera>None</VisionPositionUsedCamera>
+				<VisionPositionMethod>PatternSearch</VisionPositionMethod>
+				<AccuracyMethod>None</AccuracyMethod>
+				<AccuracyVisionPositionMethod>PatternSearch</AccuracyVisionPositionMethod>
+				<ShapeMatchConfigs>
+					<MatchIdentificationParam>
+						<RingLightintensity>19</RingLightintensity>
+						<DirectLightType>RGB</DirectLightType>
+						<DirectLightintensity>0</DirectLightintensity>
+						<DirectRedLightintensity>70</DirectRedLightintensity>
+						<DirectGreenLightintensity>12</DirectGreenLightintensity>
+						<DirectBlueLightintensity>0</DirectBlueLightintensity>
+						<Templatexml>Recipes/Bonder/20250407/TemplateConfig/PositionStubtrateMark1TrainFile.contourmxml</Templatexml>
+						<Runxml />
+						<Score>0.5</Score>
+						<MinAngle>-15</MinAngle>
+						<MaxAngle>15</MaxAngle>
+						<TemplateRoi X="634" Y="432" Width="778" Height="768" />
+						<SearchRoi X="58" Y="64" Width="1930" Height="1408" />
+						<CameraZWorkPosition>-19.4522</CameraZWorkPosition>
+						<CameraZChipSystemWorkPosition>0</CameraZChipSystemWorkPosition>
+						<OrigionAngle>0</OrigionAngle>
+						<BondTablePositionOfCreatePattern X="-195.48720000000003" Y="87.818300000000008" Z="0" Theta="0" />
+						<PositionOfMaterialCenter X="-168.00225830078125" Y="62.1328239440918" Z="0" Theta="0" />
+						<PatternOffsetWithMaterialCenter X="27.486648559570313" Y="-25.768100738525391" Z="0" Theta="0" />
+						<WaferTablePositionOfCreatePattern X="-14.76" Y="-1700.0970000000002" Z="0" Theta="0" />
+						<MaskSetting />
+					</MatchIdentificationParam>
+				</ShapeMatchConfigs>
+				<CircleSearchConfigs />
+				<EdgeSearchConfigs />
+			</VisionParameters>
+		</PositionSustrateMarkVisionParameters>
+		<PositionModuleVisionParameters>
+			<IsActive>false</IsActive>
+			<IsCompleted>false</IsCompleted>
+			<VisionPositionUsedCamera>None</VisionPositionUsedCamera>
+			<VisionPositionMethod>PatternSearch</VisionPositionMethod>
+			<AccuracyMethod>None</AccuracyMethod>
+			<AccuracyVisionPositionMethod>PatternSearch</AccuracyVisionPositionMethod>
+			<ShapeMatchConfigs />
+			<CircleSearchConfigs />
+			<EdgeSearchConfigs />
+		</PositionModuleVisionParameters>
+		<SubstrateMeasureZPosOffset>0</SubstrateMeasureZPosOffset>
+		<SubstrateTopZSystemPos>-18.2122</SubstrateTopZSystemPos>
+	</SubstrateInfos>
+	<DispenserSettings>
+		<IsCompleted>false</IsCompleted>
+		<PredispensingMode>Off</PredispensingMode>
+		<PredispensingCount>0</PredispensingCount>
+		<PredispensingIntervalMinute>0</PredispensingIntervalMinute>
+		<PredispensingIntervalSecond>0</PredispensingIntervalSecond>
+		<PredispensingOffsetXMM>0</PredispensingOffsetXMM>
+		<PredispensingOffsetYMM>0</PredispensingOffsetYMM>
+		<DispenserSystemPosXMM>0</DispenserSystemPosXMM>
+		<DispenserSystemPosYMM>0</DispenserSystemPosYMM>
+		<DispenserSystemPosZMM>0</DispenserSystemPosZMM>
+	</DispenserSettings>
+	<ProductSteps />
+</RecipeBody>

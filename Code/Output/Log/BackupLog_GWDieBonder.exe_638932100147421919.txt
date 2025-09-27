@@ -1,0 +1,3 @@
+09/11/2025 17:53:22.491	Informational	DESKTOP-BUB81TN/GWDieBonder.exe/Background logger thread	Log Manager Background		Background logging thread started
+09/11/2025 17:53:22.492	Informational	DESKTOP-BUB81TN/GWDieBonder.exe/ATThread/LocalEventTask	LocalEventTask		Starting thread 'LocalEventTask'
+09/11/2025 17:53:22.519	Informational	DESKTOP-BUB81TN/GWDieBonder.exe/ATThread/RemoteEventTask	RemoteEventTask		Starting thread 'RemoteEventTask'

@@ -1,0 +1,3 @@
+04/12/2025 14:44:26.974	Informational	DESKTOP-PJDOFVQ/GWDieBonder.exe/Background logger thread	Log Manager Background		Background logging thread started
+04/12/2025 14:44:26.974	Informational	DESKTOP-PJDOFVQ/GWDieBonder.exe/ATThread/LocalEventTask	LocalEventTask		Starting thread 'LocalEventTask'
+04/12/2025 14:44:26.996	Informational	DESKTOP-PJDOFVQ/GWDieBonder.exe/ATThread/RemoteEventTask	RemoteEventTask		Starting thread 'RemoteEventTask'

@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<ATFoundationConstants type="WestDragon.Framework.Foundation.ATFoundationConstants, WestDragon.Framework.Foundation">
+    <InterfaceSponsorDefaultTimeout>90</InterfaceSponsorDefaultTimeout>
+    <AssertLogMaxFileSize>2000000</AssertLogMaxFileSize>
+</ATFoundationConstants>

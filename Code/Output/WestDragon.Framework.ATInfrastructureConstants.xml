@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<ATInfrastructureConstants type="WestDragon.Framework.ATInfrastructureConstants, WestDragon.Framework">
+    <AlarmServiceComputer>127.0.0.1</AlarmServiceComputer>
+    <BackupNamingServicePort>9001</BackupNamingServicePort>
+    <EventDistributorPort>30000</EventDistributorPort>
+    <NamingServicePort>9000</NamingServicePort>
+    <strDebugDataDirectory>C:\Temp</strDebugDataDirectory>
+    <LoggingServiceName>LoggingService.1</LoggingServiceName>
+    <BackupNamingServiceComputer>localhost</BackupNamingServiceComputer>
+    <NamingServiceComputer>127.0.0.1</NamingServiceComputer>
+    <nNumberOfDaysToKeepXToolLogs>15</nNumberOfDaysToKeepXToolLogs>
+    <EventServiceComputer>127.0.0.1</EventServiceComputer>
+    <EventDistributorName>WestDragonEventDistributor</EventDistributorName>
+    <EventServicePort>9002</EventServicePort>
+    <BackupNamingServiceName>BackupNamingService.1</BackupNamingServiceName>
+    <NamingServiceName>NamingService.1</NamingServiceName>
+    <PingInterval>30000</PingInterval>
+    <AlarmServiceName>AlarmService.1</AlarmServiceName>
+    <KVMSwitchServiceName>KVMSwitchService.1</KVMSwitchServiceName>
+    <AlarmServicePort>9003</AlarmServicePort>
+    <TimeSynchServiceName>TimeSynchService.1</TimeSynchServiceName>
+    <XToolClientRemotingConfigFile>TerminalClient.config</XToolClientRemotingConfigFile>
+    <EventDistributorComputer>127.0.0.1</EventDistributorComputer>
+    <nMaxEventCacheCount>2000</nMaxEventCacheCount>
+    <MaxLogMessageDisplay>1000</MaxLogMessageDisplay>
+    <LoggingServiceComputer>127.0.0.1</LoggingServiceComputer>
+    <LoggingServicePort>9004</LoggingServicePort>
+    <EventServiceName>EventService.1</EventServiceName>
+</ATInfrastructureConstants>
